@@ -1,13 +1,11 @@
-# Laboratorios Dermanat · Preview
+# Laboratorios Dermanat · Propuesta de diseño
 
 [Ver la demostración](https://dtiradop.github.io/dermanat-preview/)
 
-Vista estática del WordPress local de Laboratorios Dermanat: 12 páginas, 42 fichas, catálogo con filtros y cotizador con 21 referencias tarifadas.
+Propuesta editorial para Laboratorios Dermanat: 12 páginas y 45 fichas. Textos principales un 10% más grandes, fotografías reales de planta y una nueva composición de portada, servicios, formularios y catálogo.
 
-Los valores son pesos colombianos por unidad, antes de IVA, con cinco rangos de cantidad por referencia. Las fórmulas sin tarifa se muestran como “Precio por cotizar” y no se suman como productos gratuitos. La unidad del contenido, el envase y la etiqueta se confirman con el equipo comercial.
+El cotizador incorpora las 34 referencias de `cotizador maquila.xlsx`: cinco rangos de cantidad por producto y precios unitarios en pesos colombianos, antes de IVA. Las referencias sin tarifa se identifican como pendientes de cotización. La unidad de contenido y el alcance de envases y etiquetas se confirman con el equipo comercial.
 
-El archivo `dermanat-preview.zip` contiene los HTML, estilos, imágenes y scripts. GitHub Actions lo descomprime y publica en GitHub Pages.
+GitHub Actions descomprime `dermanat-preview.zip` y publica la demostración en Pages. Los formularios simulan el flujo sin transmitir ni almacenar datos de contacto. La selección se conserva en el navegador y puede compartirse por WhatsApp mediante una acción explícita del visitante.
 
-Los formularios simulan el flujo y no envían ni almacenan datos de contacto. La selección se conserva en el navegador y puede compartirse por WhatsApp mediante una acción explícita del visitante.
-
-La edición con Elementor continúa en el WordPress local. Este repositorio no contiene bases de datos, PHP ni credenciales.
+La edición con Elementor continúa en el WordPress local. El repositorio público contiene únicamente la demostración estática, sin bases de datos, PHP ni credenciales.
