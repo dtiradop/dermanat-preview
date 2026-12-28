@@ -2,7 +2,7 @@
 
 [Ver la demostración](https://dtiradop.github.io/dermanat-preview/)
 
-Sitio de Laboratorios Dermanat: 12 páginas y 45 fichas. Inicio incluye una selección de tres fórmulas destacadas, sin atribuirles un ranking de ventas. Las tarjetas usan marcos de fotografía uniformes y mayor relleno interior. Textos principales un 10% más grandes, fotografías reales de planta y una nueva composición de portada, servicios, formularios y catálogo.
+Laboratorios Dermanat: 12 páginas y 45 fichas. Poppins en todo el sitio, superficies grises y verdes, footer gris, logo suministrado por el cliente, banners de páginas secundarias con dos botones y fotografías del banco compartido. Las imágenes de envase son referencias visuales, no una confirmación del empaque final.
 
 El cotizador incorpora las 34 referencias de `cotizador maquila.xlsx`: cinco rangos de cantidad por producto y precios unitarios en pesos colombianos, antes de IVA. Las referencias sin tarifa se identifican como pendientes de cotización. La unidad de contenido y el alcance de envases y etiquetas se confirman con el equipo comercial.
 
