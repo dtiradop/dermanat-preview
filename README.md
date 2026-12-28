@@ -9,3 +9,5 @@ El cotizador incorpora las 34 referencias de `cotizador maquila.xlsx`: cinco ran
 GitHub Actions descomprime `dermanat-preview.zip` y publica la demostración en Pages. Los formularios simulan el flujo sin transmitir ni almacenar datos de contacto. La selección se conserva en el navegador y puede compartirse por WhatsApp mediante una acción explícita del visitante.
 
 La edición con Elementor continúa en el WordPress local. El repositorio público contiene únicamente la demostración estática, sin bases de datos, PHP ni credenciales.
+
+Revisión móvil: logo proporcional, banners con contraste, botones completos y tarjetas de una columna hasta 600 px. Se verificaron las 57 páginas a 360 px y se probaron menú y cotizador a 320, 390, 600, 601 y 768 px. En celular, «Mi solicitud» aparece después de seleccionar una referencia.
